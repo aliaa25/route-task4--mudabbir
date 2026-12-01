@@ -1,0 +1,214 @@
+/* ================ Tablet ================= */
+
+@media screen and (max-width: 1200px) {
+  html {
+    font-size: 16px;
+  }
+
+  h3.display-6 {
+    font-size: 2rem;
+  }
+
+  .app {
+    grid-template-columns: 90px minmax(0, 1fr);
+  }
+
+  aside {
+    padding-inline: 0.75rem !important;
+  }
+
+  .aside-title,
+  aside h2 {
+    display: none;
+  }
+
+  .nav-list .nav-item,
+  .quick-list .quick-item {
+    font-size: 0;
+    gap: 0 !important;
+    justify-content: center;
+    padding-inline: 0 !important;
+  }
+
+  main {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    grid-template-areas:
+      "header header header header header header"
+      "balance balance income income expenses expenses"
+      "activities activities activities chart chart chart"
+      "transactions transactions transactions transactions transactions transactions"
+      "bills bills bills summary summary summary"
+      "budget budget budget cards cards cards";
+    gap: 1rem;
+    padding: 1rem;
+  }
+}
+
+@media screen and (max-width: 991px) {
+  html {
+    font-size: 14px;
+  }
+
+  main {
+    gap: 0.75rem;
+  }
+
+  main > div {
+    padding: 0.75rem;
+  }
+
+  main h2 {
+    font-size: 1.1rem;
+  }
+
+  main h3 {
+    font-size: 0.95rem;
+  }
+
+  main p,
+  main span {
+    font-size: 0.85rem;
+  }
+}
+
+/* ============== Mobile ====================== */
+
+@media screen and (max-width: 767px) {
+  html {
+    font-size: 13px;
+  }
+
+  h3.display-6 {
+    font-size: 1.6rem;
+  }
+
+  .app {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  aside {
+    display: none;
+  }
+
+  main {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      "header"
+      "balance"
+      "income"
+      "expenses"
+      "activities"
+      "transactions"
+      "bills"
+      "budget"
+      "chart"
+      "summary"
+      "cards";
+    gap: 1rem;
+    padding: 1rem;
+  }
+
+  main > div {
+    padding: 1rem;
+  }
+
+  /* ----- Header ----- */
+
+  .header {
+    flex-wrap: wrap;
+    row-gap: 1rem;
+    align-items: stretch !important;
+  }
+
+  .header-brand {
+    order: 1;
+    width: 100%;
+  }
+
+  .header-actions {
+    order: 2;
+    width: 100%;
+    justify-content: flex-start;
+    gap: 0.5rem !important;
+  }
+
+  .header-profile {
+    order: 3;
+    margin-inline-start: auto;
+    padding: 0.35rem !important;
+    gap: 0 !important;
+  }
+
+  .header-profile .profile-info {
+    display: none;
+  }
+
+  .header-status {
+    order: 3;
+    width: 100%;
+    text-align: center;
+    display: block;
+    padding: 0.6rem 1rem !important;
+  }
+
+  /* ----- Payment Cards ----- */
+
+  .payment-cards .card-flip {
+    width: 100%;
+    height: 200px;
+  }
+
+  .payment-cards .card-inner {
+    width: 100%;
+    height: 100%;
+  }
+
+  .payment-cards .card-front,
+  .payment-cards .card-back {
+    width: 100%;
+    height: 100%;
+    aspect-ratio: auto;
+  }
+
+  .payment-cards .pay-card {
+    padding: 1.25rem !important;
+  }
+
+  .payment-cards .card-number {
+    font-size: 1.15rem !important;
+  }
+
+  .payment-cards .card-back {
+    padding: 1rem;
+    gap: 0.4rem;
+  }
+
+  .payment-cards .mag-stripe {
+    height: 1.8rem;
+  }
+}
+
+/* ================ Small Mobile ============== */
+
+@media screen and (max-width: 480px) {
+  main {
+    padding: 0.75rem;
+    gap: 0.75rem;
+  }
+
+  main > div {
+    padding: 0.75rem;
+  }
+
+  .bills-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .payment-cards .card-number {
+    font-size: 1.1rem !important;
+  }
+
+  .payment-cards .pay-card {
+    padding: 1rem !important;
+  }
+}
